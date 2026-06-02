@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PawnSuite.Domain/PawnSuite.Domain.csproj" />
+  <Project Path="PawnSuite.Infrastructure/PawnSuite.Infrastructure.csproj" />
+  <Project Path="PawnSuite/PawnSuite.csproj" />
+</Solution>
